@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VOLT Electric Bikes</title>
+<meta name="description" content="Walk through VOLT's 3D virtual showroom: THUNDER, STORM, TITAN and CYCLONE electric scooters. Up to 125 km per charge, from Rs 181,000. Book a test ride with a 3S dealer near you.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="VOLT Electric Bikes: virtual showroom">
+<meta property="og:description" content="Four electric scooters, nine variants, up to 125 km per charge. Take the 3D showroom tour.">
+<meta property="og:image" content="assets/img/banner/lineup.webp">
+<link rel="icon" href="assets/img/logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top" id="top">
+  <a class="brand" href="#top" aria-label="VOLT home">
+    <img src="assets/img/logo-mark.png" alt="" width="42" height="24"><span>VOLT</span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="#showroom">Showroom</a>
+    <a href="#range">Range</a>
+    <a href="#compare">Compare</a>
+    <a href="#cost">Running cost</a>
+    <a href="#dealers">Dealers</a>
+    <a class="nav-tel" href="tel:+9221111300375">021-111-300-375</a>
+  </nav>
+  <a class="btn btn-lime top-cta" href="#ride">Book a test ride</a>
+  <button class="menu" id="menu" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span></button>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="band hero-head">
+      <h1 id="hero-title">Pakistan's next-gen electric bikes</h1>
+      <div class="hero-side">
+        <p>Electric scooters from Rs 181,000, with up to 125 km on a charge. Walk through the range in 3D, then test ride one at a dealer near you.</p>
+        <div class="cta-row">
+          <a class="btn btn-lime" href="#showroom" data-tour>Tour the showroom</a>
+          <a class="btn btn-ghost" href="#range">See all models</a>
+        </div>
+      </div>
+    </div>
+    <figure class="hero-pic">
+      <img src="assets/img/banner/lineup.webp" width="1920" height="1080" alt="Four VOLT electric scooters on a city highway at sunset" fetchpriority="high">
+      <dl class="hero-stats">
+        <div><dt>Starting at</dt><dd>Rs 181,000</dd></div>
+        <div><dt>Range per charge</dt><dd>Up to 125 km</dd></div>
+        <div><dt>Top speed</dt><dd>Up to 75 km/h</dd></div>
+        <div><dt>Motor warranty</dt><dd>36 months</dd></div>
+      </dl>
+    </figure>
+  </section>
+
+  <section class="showroom-sec" id="showroom" aria-labelledby="sr-title">
+    <div class="band sec-head">
+      <h2 id="sr-title">Virtual showroom</h2>
+      <p>Drag to look around. Select a bike to walk to it, tap the dots on a bike for its specs, or press play for a guided walk-through.</p>
+    </div>
+    <div class="sr" id="sr" tabindex="-1">
+      <div class="sr-stage"></div>
+      <div class="sr-pins" aria-hidden="false"></div>
+      <aside class="sr-panel" aria-live="polite"></aside>
+      <svg class="sr-map" viewBox="-10 -28 20 34" role="img" aria-label="Showroom floor plan"></svg>
+      <p class="sr-hint">Drag to look around</p>
+      <div class="sr-bar">
+        <button class="sr-btn sr-prev" type="button" aria-label="Previous stop">&#8249;</button>
+        <div class="sr-stops" role="tablist" aria-label="Showroom stops"></div>
+        <button class="sr-btn sr-next" type="button" aria-label="Next stop">&#8250;</button>
+        <button class="sr-btn sr-tour" type="button" aria-pressed="false"><span class="ic-play" aria-hidden="true"></span><span class="lbl">Guided tour</span></button>
+        <button class="sr-btn sr-fs" type="button" aria-label="Full screen"><span class="ic-fs" aria-hidden="true"></span></button>
+      </div>
+      <div class="sr-load" role="status">
+        <img src="assets/img/logo-mark.png" alt="" width="84" height="48">
+        <p class="sr-load-msg">Opening the showroom</p>
+        <div class="sr-meter"><i></i></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band range" id="range" aria-labelledby="range-title">
+    <div class="sec-head">
+      <h2 id="range-title">The range</h2>
+      <p>Every model has a 36-month or 30,000 km motor warranty. Graphene batteries cost less; lithium batteries carry a longer battery warranty.</p>
+    </div>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <section class="band compare" id="compare" aria-labelledby="cmp-title">
+    <div class="sec-head">
+      <h2 id="cmp-title">Compare all nine variants</h2>
+      <div class="chips" role="group" aria-label="Filter by battery">
+        <button class="chip" type="button" data-chem="all" aria-pressed="true">All batteries</button>
+        <button class="chip" type="button" data-chem="Graphene" aria-pressed="false">Graphene</button>
+        <button class="chip" type="button" data-chem="Lithium" aria-pressed="false">Lithium and LiFePO4</button>
+      </div>
+    </div>
+    <div class="scroll">
+      <table class="cmp stack" id="cmp">
+        <thead>
+          <tr>
+            <th scope="col"><button type="button" data-sort="name">Variant</button></th>
+            <th scope="col">Battery</th>
+            <th scope="col" class="num"><button type="button" data-sort="kwh">Energy</button></th>
+            <th scope="col" class="num"><button type="button" data-sort="range">Range</button></th>
+            <th scope="col" class="num"><button type="button" data-sort="speed">Top speed</button></th>
+            <th scope="col" class="num"><button type="button" data-sort="motor">Motor</button></th>
+            <th scope="col">Battery warranty</th>
+            <th scope="col" class="num" aria-sort="ascending"><button type="button" data-sort="price" data-dir="asc">Price</button></th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="note">Ex-showroom prices as listed on volt.com.pk. Energy is battery voltage times amp-hours. Select a column heading to sort.</p>
+  </section>
+
+  <section class="band cost" id="cost" aria-labelledby="cost-title">
+    <div class="cost-grid">
+      <form class="cost-in" id="cost-form" onsubmit="return false">
+        <h2 id="cost-title">Running cost against petrol</h2>
+        <label class="fld"><span>Bike</span>
+          <select id="c-variant"></select>
+        </label>
+        <label class="fld fld-range"><span>Distance per day <output id="c-km-out" for="c-km">40 km</output></span>
+          <input id="c-km" type="range" min="5" max="150" step="5" value="40">
+        </label>
+        <div class="fld-row">
+          <label class="fld"><span>Petrol, Rs per litre</span><input id="c-petrol" type="number" inputmode="decimal" min="1" step="1" value="265"></label>
+          <label class="fld"><span>Petrol bike, km per litre</span><input id="c-kml" type="number" inputmode="decimal" min="1" step="1" value="50"></label>
+          <label class="fld"><span>Electricity, Rs per kWh</span><input id="c-tariff" type="number" inputmode="decimal" min="1" step="1" value="55"></label>
+        </div>
+        <p class="small">Starting rates are examples, so enter your own petrol price and electricity tariff. Assumes 30 riding days, the lower end of the rated range, and 10% charging loss.</p>
+      </form>
+      <div class="cost-out" aria-live="polite">
+        <p class="save-l">Monthly saving</p>
+        <p class="save" id="c-save">Rs 0</p>
+        <p class="save-sub" id="c-save-sub">compared with a petrol bike</p>
+        <div class="bars" id="c-bars"></div>
+        <dl class="facts" id="c-facts"></dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="band dealers" id="dealers" aria-labelledby="dl-title">
+    <div class="sec-head">
+      <h2 id="dl-title">Find a 3S dealer</h2>
+      <p id="dl-intro">Authorised dealerships for sales, service and spare parts.</p>
+    </div>
+    <div class="dl-grid">
+      <aside class="dl-side">
+        <label class="fld"><span>Search by name, area or city</span><input id="dl-q" type="search" placeholder="Try Johar Town or Karachi" autocomplete="off"></label>
+        <div class="dl-cities" id="dl-cities" role="group" aria-label="Cities"></div>
+      </aside>
+      <div>
+        <p class="dl-count" id="dl-count" aria-live="polite"></p>
+        <div class="dl-list" id="dl-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band about" id="about" aria-labelledby="about-title">
+    <div class="about-grid">
+      <div>
+        <h2 id="about-title">Electric mobility from Eiffel Industries</h2>
+        <p>VOLT is the electric mobility business of Eiffel Industries Limited. Its goal is to become a leading and trusted electric mobility brand that transforms urban transportation through innovative, eco-friendly and affordable electric scooters.</p>
+        <p>The mission is to give every Pakistani clean, sustainable and budget-friendly mobility, guided by four values: sustainability, affordability, technological innovation and customer-centricity.</p>
+      </div>
+      <figure class="quote">
+        <blockquote><p>The future is not something we wait for; it is something we build, day by day, ride by ride.</p></blockquote>
+        <figcaption>Managing Director, VOLT</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="band ride" id="ride" aria-labelledby="ride-title">
+    <div class="ride-grid">
+      <div class="ride-info">
+        <h2 id="ride-title">Book a test ride</h2>
+        <p>Tell us which bike and which city. The request opens in WhatsApp with everything filled in, and our team will confirm a time at the nearest dealer.</p>
+        <ul class="contact">
+          <li><span>Call</span><a href="tel:+9221111300375">021-111-300-375</a></li>
+          <li><span>WhatsApp</span><a href="https://wa.me/923197205218" target="_blank" rel="noopener">0319 7205218</a></li>
+          <li><span>Email</span><a href="mailto:customersupport@volt.com.pk">customersupport@volt.com.pk</a></li>
+          <li><span>Head office</span><a href="https://www.google.com/maps/dir/?api=1&amp;destination=31.5204,74.3587" target="_blank" rel="noopener">Plot 21-E, Block L, Gulberg 3, Main Ferozepur Road, Lahore</a></li>
+          <li><span>Hours</span><b>Monday to Friday, 10:00 am to 6:00 pm</b></li>
+        </ul>
+      </div>
+      <form class="ride-form" id="ride-form" novalidate>
+        <div class="fld-row two">
+          <label class="fld"><span>Your name</span><input id="r-name" name="name" type="text" autocomplete="name" required></label>
+          <label class="fld"><span>Mobile number</span><input id="r-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="03XX XXXXXXX" required></label>
+        </div>
+        <div class="fld-row two">
+          <label class="fld"><span>City</span><select id="r-city" name="city" required></select></label>
+          <label class="fld"><span>Bike</span><select id="r-model" name="model"></select></label>
+        </div>
+        <div class="fld-row two">
+          <label class="fld"><span>Preferred day</span><input id="r-date" name="date" type="date"></label>
+          <label class="fld"><span>Preferred time</span>
+            <select id="r-time" name="time"><option>Morning</option><option selected>Afternoon</option><option>Evening</option></select>
+          </label>
+        </div>
+        <label class="fld"><span>Anything we should know? (optional)</span><textarea id="r-notes" name="notes" rows="3"></textarea></label>
+        <p class="r-near" id="r-near" aria-live="polite"></p>
+        <button class="btn btn-lime btn-wide" type="submit">Send request on WhatsApp</button>
+        <p class="r-status" id="r-status" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot band">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="#top" aria-label="VOLT home"><img src="assets/img/logo-mark.png" alt="" width="42" height="24"><span>VOLT</span></a>
+      <p>VOLT EV Pakistan, part of Eiffel Industries Limited.</p>
+    </div>
+    <nav aria-label="Models">
+      <h3>Models</h3>
+      <a href="https://volt.com.pk/pages/thunder-li">THUNDER</a>
+      <a href="https://volt.com.pk/pages/volt-ev-storm">STORM</a>
+      <a href="https://volt.com.pk/pages/titan-li-pro">TITAN</a>
+      <a href="https://volt.com.pk/pages/cyclone-li-pro">CYCLONE</a>
+    </nav>
+    <nav aria-label="Support">
+      <h3>Support</h3>
+      <a href="https://volt.com.pk/pages/find-a-dealer">Find a dealer</a>
+      <a href="https://volt.com.pk/pages/bacome-a-dealer">Become a dealer</a>
+      <a href="https://volt.com.pk/pages/warranty">Warranty</a>
+      <a href="https://volt.com.pk/pages/faqs">FAQs</a>
+    </nav>
+    <nav aria-label="Company">
+      <h3>Company</h3>
+      <a href="https://volt.com.pk/pages/about-us">About us</a>
+      <a href="https://volt.com.pk/pages/volt-career">Careers</a>
+      <a href="https://volt.com.pk/pages/contact">Contact</a>
+    </nav>
+    <nav aria-label="Social">
+      <h3>Follow</h3>
+      <a href="https://www.facebook.com/voltevpk/" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.instagram.com/ride_voltpk/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.tiktok.com/@ridevoltpk" target="_blank" rel="noopener">TikTok</a>
+    </nav>
+  </div>
+  <p class="foot-note">Prices are ex-showroom and may change. Range depends on load, speed, road and weather.</p>
+</footer>
+
+<dialog class="spin" id="spin" aria-labelledby="spin-title">
+  <div class="spin-head">
+    <div><h3 id="spin-title">360° view</h3><p id="spin-sub"></p></div>
+    <button class="spin-x" type="button" aria-label="Close">&times;</button>
+  </div>
+  <div class="spin-view" id="spin-view" tabindex="0" aria-label="Drag, or use the arrow keys, to turn the bike">
+    <img id="spin-img" alt="" draggable="false">
+    <p class="spin-tip">Drag to turn</p>
+  </div>
+  <div class="spin-ctl">
+    <button class="sr-btn" type="button" id="spin-prev" aria-label="Turn left">&#8249;</button>
+    <input type="range" id="spin-range" min="0" max="5" step="1" value="0" aria-label="Angle">
+    <button class="sr-btn" type="button" id="spin-next" aria-label="Turn right">&#8250;</button>
+  </div>
+  <div class="spin-colors" id="spin-colors" role="group" aria-label="Colours"></div>
+</dialog>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
